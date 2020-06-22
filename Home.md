@@ -1,6 +1,6 @@
 # Welcome to the PacManBlazor wiki!
 
-![](img/2020-06-22-15-54-10.png2020-06-22-15-54-10.png)
+![screenshot](img/screenshot.png)
 
 PACMAN is the famous arcade game from 1980.
 
