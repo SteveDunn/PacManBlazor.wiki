@@ -1,5 +1,7 @@
 # Welcome to the PacManBlazor wiki!
 
+![](img/2020-06-22-15-54-10.png2020-06-22-15-54-10.png)
+
 PACMAN is the famous arcade game from 1980.
 
 This repository is my interpretation of that game in C# and Blazor WebAssembly.
